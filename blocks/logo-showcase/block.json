@@ -1,0 +1,43 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "nexura/logo-showcase",
+	"title": "Logo Showcase",
+	"category": "widgets",
+	"icon": "grid-view",
+	"description": "Show client and partner logos in a responsive grid or carousel.",
+	"keywords": [ "logo", "slider", "carousel", "clients", "partners" ],
+	"textdomain": "nexura-logo-showcase",
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	},
+	"attributes": {
+		"group": { "type": "string", "default": "" },
+		"limit": { "type": "number", "default": -1 },
+		"orderby": { "type": "string", "default": "menu_order" },
+		"order": { "type": "string", "default": "ASC" },
+		"logo_height": { "type": "string", "default": "auto" },
+		"card_style": { "type": "string", "default": "style-1" },
+		"box_shadow": { "type": "string", "default": "none" },
+		"border_type": { "type": "string", "default": "none" },
+		"border_width": { "type": "number", "default": 1 },
+		"border_color": { "type": "string", "default": "#e3e8ee" },
+		"layout": { "type": "string", "default": "grid" },
+		"columns": { "type": "number", "default": 4 },
+		"tablet_columns": { "type": "number", "default": 3 },
+		"mobile_columns": { "type": "number", "default": 2 },
+		"arrows": { "type": "boolean", "default": true },
+		"arrow_position": { "type": "string", "default": "outside" },
+		"dots": { "type": "boolean", "default": true },
+		"autoplay": { "type": "boolean", "default": true },
+		"autoplay_speed": { "type": "number", "default": 3000 },
+		"direction": { "type": "string", "default": "left" }
+	},
+	"editorScript": "nexura-ls-block-editor",
+	"style": [ "nexura-ls-swiper-css", "nexura-ls-style" ]
+}
